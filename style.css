@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.stopwatch-container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #4CAF50;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.control-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.start {
+    background-color: #4CAF50;
+}
+
+.start:hover {
+    background-color: #45a049;
+}
+
+.stop {
+    background-color: #f44336;
+}
+
+.stop:hover {
+    background-color: #da190b;
+}
+
+#resetBtn {
+    background-color: #2196F3;
+}
+
+#resetBtn:hover {
+    background-color: #0b7dda;
+}
+
+#lapBtn {
+    background-color: #ff9800;
+}
+
+#lapBtn:hover {
+    background-color: #e68a00;
+}
+
+.laps {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.laps li {
+    background-color: #eee;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+}
+
+/* Scrollbar styling for better aesthetics
+.laps::-webkit-scrollbar {
+    width: 8px;
+}
+
+.laps::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+} */
